@@ -48,7 +48,7 @@ function Footer() {
             <div className="text-xl font-extrabold text-slate-900 tracking-tight">
               Adithya<span className="text-indigo-600">.A</span>
             </div>
-            <p className="text-sm font-medium text-slate-600 max-w-md leading-relaxed mx-auto md:mx-0">
+            <p className="text-sm font-medium text-slate-700 max-w-md leading-relaxed mx-auto md:mx-0">
               An aspiring Computer Engineering student specializing in building clean, 
               scalable, and intuitive software applications. Dedicated to problem-solving, 
               continuous industry learning, and mastering modern web workflows.
@@ -57,7 +57,7 @@ function Footer() {
 
           {/* Column 2: Elegant Navigation Matrix */}
           <div className="flex flex-col items-center md:items-start">
-            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-3">
+            <span className="text-[10px] font-bold text-slate-600 uppercase tracking-wider mb-3">
               Navigation
             </span>
             <ul className="grid grid-cols-2 gap-x-8 gap-y-2 text-center md:text-left">
@@ -65,7 +65,7 @@ function Footer() {
                 <li key={index}>
                   <a
                     href={link.href}
-                    className="text-xs font-semibold text-slate-600 hover:text-indigo-600 transition duration-200 block py-0.5"
+                    className="text-xs font-semibold text-slate-900 hover:text-indigo-600 transition duration-200 block py-0.5"
                   >
                     {link.label}
                   </a>
@@ -76,20 +76,20 @@ function Footer() {
 
           {/* Column 3: Quick Reach Meta Block */}
           <div className="flex flex-col items-center md:items-end justify-start text-center md:text-right">
-            <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-3">
+            <span className="text-[10px] font-bold text-slate-600 uppercase tracking-wider mb-3">
               Quick Connect
             </span>
             <div className="space-y-2">
               <a 
                 href="mailto:adithyaadhu2024@gmail.com" 
-                className="flex items-center justify-center md:justify-end gap-2 text-xs font-semibold text-slate-600 hover:text-indigo-600 transition duration-200"
+                className="flex items-center justify-center md:justify-end gap-2 text-xs font-semibold text-slate-900 hover:text-indigo-600 transition duration-200"
               >
                 <FaEnvelope className="text-[11px] text-indigo-500" />
                 <span className="break-all">adithyaadhu2024@gmail.com</span>
               </a>
               <a 
                 href="tel:+917012053559" 
-                className="flex items-center justify-center md:justify-end gap-2 text-xs font-semibold text-slate-600 hover:text-indigo-600 transition duration-200"
+                className="flex items-center justify-center md:justify-end gap-2 text-xs font-semibold text-slate-900 hover:text-indigo-600 transition duration-200"
               >
                 <FaPhoneAlt className="text-[11px] text-indigo-500" />
                 <span>+91 7012053559</span>

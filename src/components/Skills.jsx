@@ -112,12 +112,12 @@ function Skills() {
             >
               <div>
                 {/* Category Header metadata */}
-                <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-2">
+                <h3 className="text-sm font-bold text-slate-700 uppercase tracking-wider mb-2">
                   {category.title}
                 </h3>
                 
                 {/* Short descriptive blurb under category heading */}
-                <p className="text-xs font-medium text-slate-500 leading-relaxed mb-6">
+                <p className="text-xs font-medium text-slate-800 leading-relaxed mb-6">
                   {category.description}
                 </p>
 

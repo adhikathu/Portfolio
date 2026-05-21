@@ -60,7 +60,7 @@ function Project() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
-          <span className="uppercase tracking-[0.25em] text-slate-500 text-xs font-bold block mb-3">
+          <span className="uppercase tracking-[0.25em] text-slate-700 text-xs font-bold block mb-3">
             Portfolio
           </span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
@@ -106,7 +106,7 @@ function Project() {
               <div className="pt-4 border-t border-slate-900/5">
                 <div className="flex items-center gap-2 text-slate-400 mb-3">
                   <FaLayerGroup className="text-xs text-slate-500" />
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">
                     Architecture & Stack
                   </h4>
                 </div>
@@ -145,7 +145,7 @@ function Project() {
             variants={blockVariants}
           >
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-6 pb-2 border-b border-slate-900/5">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-6 pb-2 border-b border-slate-900/5">
                 Core System Implementations & Performance
               </h4>
               

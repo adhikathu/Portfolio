@@ -52,7 +52,7 @@ export default function Contact() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
-          <span className="uppercase tracking-[0.25em] text-slate-500 text-xs font-bold block mb-3">
+          <span className="uppercase tracking-[0.25em] text-slate-900 text-xs font-bold block mb-3">
             Handshake Protocol
           </span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
@@ -79,21 +79,21 @@ export default function Contact() {
               variants={blockVariants}
             >
               <div>
-                <h3 className="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4 pb-2 border-b border-slate-900/5">
+                <h3 className="text-sm font-bold text-slate-700 uppercase tracking-wider mb-4 pb-2 border-b border-slate-900/5">
                   System Parameters
                 </h3>
                 <p className="text-base text-slate-700 font-medium leading-relaxed mb-4">
                   Open for software development collaborations, engineering problem-solving, or infrastructure discussions.
                 </p>
-                <p className="text-sm text-slate-500 font-medium leading-relaxed">
+                <p className="text-sm text-slate-700 font-medium leading-relaxed">
                   Drop a message to automatically queue an entry into my workspace stream. Let's build something exceptional.
                 </p>
               </div>
 
               {/* Geo-Location Matrix Tag */}
               <div className="mt-8 pt-4 border-t border-slate-900/5 space-y-1.5 text-xs font-bold text-slate-400 uppercase tracking-wider">
-                <div className="flex justify-between"><span className="text-slate-400">Endpoint:</span> <span className="text-slate-800">Kerala, India</span></div>
-                <div className="flex justify-between"><span className="text-slate-400">Timezone:</span> <span className="text-slate-800">IST (UTC +5:30)</span></div>
+                <div className="flex justify-between"><span className="text-slate-700">Endpoint:</span> <span className="text-slate-800">Kerala, India</span></div>
+                <div className="flex justify-between"><span className="text-slate-700">Timezone:</span> <span className="text-slate-800">IST (UTC +5:30)</span></div>
               </div>
             </motion.div>
 
@@ -158,7 +158,7 @@ export default function Contact() {
               {/* Name & Email Inputs row */}
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-[10px] text-slate-400 font-bold uppercase tracking-wider mb-1.5">
+                  <label className="block text-[10px] text-slate-700 font-bold uppercase tracking-wider mb-1.5">
                     sender_name
                   </label>
                   <input
@@ -172,7 +172,7 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] text-slate-400 font-bold uppercase tracking-wider mb-1.5">
+                  <label className="block text-[10px] text-slate-700 font-bold uppercase tracking-wider mb-1.5">
                     sender_email
                   </label>
                   <input
@@ -188,7 +188,7 @@ export default function Contact() {
 
               {/* Message Input Box Block */}
               <div>
-                <label className="block text-[10px] text-slate-400 font-bold uppercase tracking-wider mb-1.5">
+                <label className="block text-[10px] text-slate-700 font-bold uppercase tracking-wider mb-1.5">
                   message_content
                 </label>
                 <textarea

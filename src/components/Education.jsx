@@ -126,14 +126,14 @@ function Education() {
             variants={blockVariants}
           >
             <div>
-              <div className="flex items-center gap-2.5 text-slate-400 mb-4 pb-2 border-b border-slate-900/5">
+              <div className="flex items-center gap-2.5 text-slate-500 mb-4 pb-2 border-b border-slate-900/5">
                 <FaBookOpen className="text-base text-indigo-600" />
                 <h3 className="text-xs font-bold uppercase tracking-wider">
                   Core Specialization
                 </h3>
               </div>
               
-              <p className="text-xs font-medium text-slate-500 leading-relaxed mb-6">
+              <p className="text-xs font-medium text-slate-600 leading-relaxed mb-6">
                 Key subjects and theoretical architectures mastered throughout the academic modules:
               </p>
 
